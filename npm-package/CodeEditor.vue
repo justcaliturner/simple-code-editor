@@ -83,8 +83,7 @@
             marginLeft: showLineNums ? lineNumsWidth + 'px' : '0',
             width: showLineNums ? 'calc(100% - ' + lineNumsWidth + 'px)' : '100%',
           }"
-        >
-        <code
+        ><code
           ref="code"
           v-highlight="contentValue"
           :class="languageClass"
