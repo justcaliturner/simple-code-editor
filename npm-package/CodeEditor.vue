@@ -92,9 +92,7 @@
             left: left + 'px',
             fontSize: fontSize,
             padding: !header ? padding : lineNums ? '10px ' + padding + ' ' + padding : '0 ' + padding + ' ' + padding,
-          }">
-        </code>
-      </pre>
+          }"></code></pre>
       </div>
     </div>
   </div>
